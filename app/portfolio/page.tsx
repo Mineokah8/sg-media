@@ -17,7 +17,7 @@ const projects = [
     category: "Streaming Platform",
     description:
       "Alpha TV is a subscription-based streaming service that lets you watch sermons, movies, series, news, and live channels — anytime, anywhere.",
-    image: "/images/portfolio/gadgets.png",
+    image: "/images/portfolio/alpha-logo.png",
     technologies: ["React Native", "Node.js", "AWS", "Video Streaming"],
     color: "bg-primary/20",
     link: "https://www.myalphatv.com/",
@@ -25,10 +25,10 @@ const projects = [
   {
     id: "csdon",
     title: "CS-DON",
-    category: "Non-Profit Website",
+    category: "Non-Profit Organization",
     description:
       "The Child Survival and Development Organization of Nigeria (CSDON) is a not-for-profit, non-governmental organization that serves as a rallying point for promoting the well-being of all Nigerians with a focus on African mothers with their children by supporting maternal and child healthcare initiatives across the different states in Nigeria and the different countries in Africa.",
-    image: "/images/portfolio/csdon.jpg",
+    image: "/images/portfolio/download (2).jpeg",
     technologies: ["Next.js", "CMS Integration", "Donations System"],
     color: "bg-emerald-500/20",
     link: "https://csdon.org/",
@@ -76,7 +76,7 @@ export default function PortfolioPage() {
                       src={project.image}
                       alt={project.title}
                       fill
-                      className="object-cover"
+                      className="object-contain p-4"
                     />
                   </div>
                 </div>

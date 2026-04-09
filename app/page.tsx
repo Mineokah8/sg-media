@@ -7,13 +7,13 @@ import { CTASection } from "@/components/home/cta-section"
 
 export default function HomePage() {
   return (
-    <>
+    <div className="overflow-x-hidden w-full">
       <HeroSection />
       <ServicesSection />
       <AboutSection />
       <WhyChooseUsSection />
       <TestimonialsSection />
       <CTASection />
-    </>
+    </div>
   )
 }

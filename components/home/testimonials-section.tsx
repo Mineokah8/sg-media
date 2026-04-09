@@ -22,23 +22,17 @@ const testimonials = [
   },
 ]
 
-const clientLogos = [
-  "TechCorp",
-  "InnovateLabs",
-  "DigitalPro",
-  "CloudBase",
-  "DataSync",
-  "NextGen",
-]
-
 export function TestimonialsSection() {
   return (
-    <section className="py-24">
-      <div className="container mx-auto px-4">
+    <section className="py-16 sm:py-20 lg:py-24 overflow-hidden w-full">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <span className="text-primary text-sm font-medium tracking-wider uppercase">Testimonials</span>
-          <h2 className="text-3xl md:text-4xl font-bold mt-4 mb-6 text-balance">
+        <div className="text-center max-w-2xl mx-auto mb-12 lg:mb-16">
+          <span className="text-primary text-sm font-medium tracking-wider uppercase">
+            Testimonials
+          </span>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mt-4 mb-6 text-balance">
             What Our Clients Say
           </h2>
           <p className="text-muted-foreground leading-relaxed">
@@ -47,21 +41,23 @@ export function TestimonialsSection() {
         </div>
 
         {/* Testimonials Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {testimonials.map((testimonial) => (
             <Card key={testimonial.author} className="bg-card border-border">
-              <CardContent className="p-8">
-                <Quote className="h-10 w-10 text-primary/20 mb-6" />
-                <p className="text-foreground leading-relaxed mb-8">&ldquo;{testimonial.quote}&rdquo;</p>
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                    <span className="text-primary font-semibold text-lg">
+              <CardContent className="p-6 sm:p-8">
+                <Quote className="h-8 w-8 sm:h-10 sm:w-10 text-primary/20 mb-5" />
+                <p className="text-foreground leading-relaxed mb-6 text-sm sm:text-base">
+                  &ldquo;{testimonial.quote}&rdquo;
+                </p>
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+                    <span className="text-primary font-semibold text-base sm:text-lg">
                       {testimonial.author.charAt(0)}
                     </span>
                   </div>
                   <div>
-                    <div className="font-semibold text-foreground">{testimonial.author}</div>
-                    <div className="text-sm text-muted-foreground">
+                    <div className="font-semibold text-foreground text-sm sm:text-base">{testimonial.author}</div>
+                    <div className="text-xs sm:text-sm text-muted-foreground">
                       {testimonial.role}, {testimonial.company}
                     </div>
                   </div>
@@ -71,20 +67,6 @@ export function TestimonialsSection() {
           ))}
         </div>
 
-        {/* Client Logos */}
-        <div className="border-t border-border pt-16">
-          <p className="text-center text-muted-foreground mb-10">Trusted by leading companies worldwide</p>
-          <div className="flex flex-wrap justify-center items-center gap-12">
-            {clientLogos.map((logo) => (
-              <div
-                key={logo}
-                className="text-2xl font-bold text-muted-foreground/30 hover:text-muted-foreground/50 transition-colors"
-              >
-                {logo}
-              </div>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   )
